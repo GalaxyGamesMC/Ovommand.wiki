@@ -1,12 +1,12 @@
 [A - Understand Enums](#a---understand-enums)<br>
 [B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
-⠀⠀[1. Register custom enum](#1-register-custom-enum)<br>
+⠀⠀[1. Getting with custom enum](#1-getting-with-custom-enum)<br>
 ⠀⠀[2. How to add Enum Parameter to my Command](#2-how-to-add-enum-parameter-to-my-command)<br>
 [C - List of command enums](#c---list-of-command-enums)<br>
-⠀⠀[Boolean](#boolean)<br>
-⠀⠀[Vanilla Gamemode](#gamemode)<br>
-⠀⠀[PocketMine Gamemode](#pocketmine-gamemode)<br>
-⠀⠀[Online players](#online-players)
+⠀⠀- [Boolean](#boolean)<br>
+⠀⠀- [Vanilla Gamemode](#gamemode)<br>
+⠀⠀- [PocketMine Gamemode](#pocketmine-gamemode)<br>
+⠀⠀- [Online players](#online-players)
 # A - Understand Enums
 In Minecraft Bedrock Edition, command enums refer to the predefined values or options that can be used as parameters in various commands. These enums are essentially a set of constants that represent different states, properties, or types within the game.
 
