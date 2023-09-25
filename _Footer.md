@@ -1,2 +1,2 @@
-| [Home](https://github.com/GalaxyGamesMC/Ovommand/wiki) | [Back to top](#) | [Parser]() | [Enums]() | [Parameters]() | [FQA]() |
-|--------------------------------------------------------|------------------|------------|-----------|----------------|---------|
+| [Home](https://github.com/GalaxyGamesMC/Ovommand/wiki) | [Back to top](#) | [Parser]() | [Enums](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum) | [Parameters](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter) | [FQA]() |
+|--------------------------------------------------------|------------------|------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|---------|
