@@ -79,7 +79,7 @@ $showAliases = [
     "false" => "no"
 ];
 
-$enum = new Soft("myEnum", $values, [], $showAliases);
+$enum = new Soft("myEnum2", $values, [], $showAliases);
 $enumManager->register($enum);
 $enum->addValue("none", null);
 $enum->addValues(["a1" => 1, "a2" => 2, "a3" => 3, "a4" => 4]);
@@ -105,6 +105,7 @@ class TestCommand extends BaseCommand{
 		$this->registerParameters(0,
 			new EnumParameter("first", DefaultEnums::ONLINE_PLAYER),
 			new EnumParameter("second", DefaultEnums::BOOLEAN),
+			new EnumParameter("third", "myEnum")
 		);
 	}
 	
