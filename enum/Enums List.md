@@ -8,6 +8,7 @@ In this case, the possible enum values would be:
 - `creative`: Represents the Creative game mode.
 - `adventure`: Represents the Adventure game mode.
 - `spectator`: Represents the Spectator game mode.
+
 By using one of these enum values as an parameter in the command, you can change a player's gamemode.
 
 Enums are a way to group options together. There are two types of enums: hardcoded enum (or hard enum) and soft enum.
