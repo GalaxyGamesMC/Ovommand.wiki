@@ -11,13 +11,15 @@ Eg:
 
 <span style="color:yellow">some *blue* text</span>.
 
+
 <style>
 r { color: Red }
 o { color: Orange }
 g { color: Green }
 </style>
 
-# TODOs:
+
+TODOs:
 
 - <r>TODO:</r> Important thing to do
 - <o>TODO:</o> Less important thing to do
