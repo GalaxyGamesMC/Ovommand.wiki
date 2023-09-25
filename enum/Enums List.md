@@ -16,8 +16,7 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 | `false` |         | false |
 ## GameMode
 Name: `GameMode`<br>
-Ovommand: [DefaultEnums::VANILLA_GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
-Source: me >:)
+Ovommand: [DefaultEnums::VANILLA_GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 | Name        | Aliases | Value                                                                                                  |
 |-------------|---------|--------------------------------------------------------------------------------------------------------|
@@ -27,8 +26,7 @@ Source: me >:)
 | `survival`  | `s`     | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## PocketMine GameMode
 Name: `PMGameMode`<br>
-Ovommand: [DefaultEnums::GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
-Source: me >:)
+Ovommand: [DefaultEnums::GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 | Name        | Show aliases | Hidden aliases | Value                                                                                                  |
 |-------------|--------------|----------------|--------------------------------------------------------------------------------------------------------|
@@ -38,7 +36,6 @@ Source: me >:)
 | `survival`  | `s`          | `0`            | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## Online players
 Name: `OnlinePlayers`<br>
-Ovommand: [DefaultEnums::ONLINE_PLAYER](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
-Source: me >:)
+Ovommand: [DefaultEnums::ONLINE_PLAYER](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 Show all online players
