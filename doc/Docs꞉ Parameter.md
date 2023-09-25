@@ -9,4 +9,6 @@ Eg:
 /difficulty <difficulty: int>
 ```
 
-$${\color{red}akdnalndkjandkajndkjnaskdnans}$$
+````diff
++ Green Text
+- Red Text
