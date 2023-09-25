@@ -6,23 +6,39 @@
 | [`PocketMine GameMode`](#pocketmine-gamemode) | PocketMine-MP Gamemode     | false      | true      |
 | [`Online Players`](#pocketmine-gamemode)      | PocketMine-MP Gamemode     | false      | true      |
 ## Boolean
+Name: `Boolean`<br>
+Ovommand: [DefaultEnums::BOOLEAN](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
+Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/boolean)
+
 | Name    | Aliases | Value |
 |---------|---------|-------|
 | `true`  |         | true  |
 | `false` |         | false |
 ## GameMode
-| Name        | Aliases | Value                                                                                                                                      |
-|-------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| `adventure` | `a`     | [`Gamemode::ADVENTURE()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L37) |
-| `creative`  | `c`     | [`Gamemode::CREATIVE()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L38)  |
-| `spectator` |         | [`Gamemode::SPECTATOR()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L39) |
-| `survival`  | `s`     | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L40)  |
+Name: `GameMode`<br>
+Ovommand: [DefaultEnums::VANILLA_GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
+Source: me >:)
+
+| Name        | Aliases | Value                                                                                                  |
+|-------------|---------|--------------------------------------------------------------------------------------------------------|
+| `adventure` | `a`     | [`Gamemode::ADVENTURE()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L37) |
+| `creative`  | `c`     | [`Gamemode::CREATIVE()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L38)  |
+| `spectator` |         | [`Gamemode::SPECTATOR()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L39) |
+| `survival`  | `s`     | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## PocketMine GameMode
-| Name        | Show aliases | Hidden aliases | Value                                                                                                                                      |
-|-------------|--------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| `adventure` | `a`          | `2`            | [`Gamemode::ADVENTURE()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L37) |
-| `creative`  | `c`          | `1`            | [`Gamemode::CREATIVE()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L38)  |
-| `spectator` | `v`          | `3`            | [`Gamemode::SPECTATOR()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L39) |
-| `survival`  | `s`          | `0`            | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/c028bb9055c28aa9e64349fc42cd341d4a2e930c/src/player/GameMode.php#L40)  |
+Name: `PMGameMode`<br>
+Ovommand: [DefaultEnums::GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
+Source: me >:)
+
+| Name        | Show aliases | Hidden aliases | Value                                                                                                  |
+|-------------|--------------|----------------|--------------------------------------------------------------------------------------------------------|
+| `adventure` | `a`          | `2`            | [`Gamemode::ADVENTURE()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L37) |
+| `creative`  | `c`          | `1`            | [`Gamemode::CREATIVE()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L38)  |
+| `spectator` | `v`          | `3`            | [`Gamemode::SPECTATOR()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L39) |
+| `survival`  | `s`          | `0`            | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## Online players
+Name: `OnlinePlayers`<br>
+Ovommand: [DefaultEnums::ONLINE_PLAYER](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
+Source: me >:)
+
 Show all online players
