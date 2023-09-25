@@ -1,8 +1,7 @@
 [Home ](https://github.com/GalaxyGamesMC/Ovommand/wiki)⠀⠀[ Back to top ](#)⠀⠀[ Getting Started ](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand)⠀⠀[ Parameters ](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter)⠀⠀[ Enums ](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum)⠀⠀[ FQA](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-General)
 
 <p align="left">
-<img alt="ovo_logo" src="https://avatars.githubusercontent.com/u/95261113?s=200&v=4" width="12" height="12">
-© <small>2023 GalaxyGamesMC</small>
+<img alt="ovo_logo" src="https://avatars.githubusercontent.com/u/95261113?s=200&v=4" width="12" height="12"> ©<small> 2023 GalaxyGamesMC</small>⠀⠀⠀⠀⠀
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki">⠀Home⠀</a>⠀
 <a href="#">⠀Back to top⠀</a>⠀
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand">⠀Getting Started⠀</a>⠀
