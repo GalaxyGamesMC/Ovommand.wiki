@@ -5,6 +5,31 @@ It has a name and type that has auto-complete and displays client-side when the 
 With Ovommand, parameters are divided into separate classes that integrate support features and parse the received command results into data automatically.<br>
 Eg: <!---For coloring purpose :)-->
 ```xml
-/difficulty <difficulty: Difficulty>
+/difficulty <difficulty: string>
 /difficulty <difficulty: int>
 ```
+where `/difficulty` is the command name with the slash, `difficulty` is the name of the parameter and (`int` or `string`) is the type of that parameter.
+
+The above commands can be recreated using the following codes:
+```php
+class TestCMD extends BaseCommand{
+	public function prepare() : void{
+		$this->registerParameters(0,
+			new EnumParameter("difficulty", ),
+		);
+		$this->registerParameters(1,
+			new EnumParameter("difficulty", ),
+		);
+	}
+}
+//TODO: UPDATE LATER
+//NOTE: FAILED EXAMPLE
+```
+# B - List of Parameters Type:
+| Type    | Description                                                                                                                                                                                                                                                                        | Supported | Note |
+|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|------|
+| int     | A 32-bit `integer`, (1, 2, 3, -1, 21).                                                                                                                                                                                                                                             | true      |      |
+| float   | Must be a floating point number. (1, 2.3, 4, 5.6)                                                                                                                                                                                                                                  | true      |      |
+| x y z   | 3 floats separated by spaces to specify coordinates.<br>Each value can also have a tilde (~), which indicates no change from the execution origin on that axis, or a tilde followed by a number (~5) to indicate the number of blocks away from the execution origin on that axis. | true      |      |
+| string  | Either a single word or text within "quotation marks".                                                                                                                                                                                                                             | true      |      |
+| message | Text that does not need to be in quotation marks.                                                                                                                                                                                                                                  | true      |      |
