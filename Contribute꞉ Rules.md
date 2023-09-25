@@ -43,6 +43,10 @@ original < >
 
 
 
+```diff
++ Green Text
+- Red Text
+```
 
 
 - [Paste Your Document In Here](#paste-your-document-in-here)
