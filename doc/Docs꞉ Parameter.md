@@ -34,6 +34,19 @@ class TestCMD extends BaseCommand{
 | x y z   | 3 floats separated by spaces to specify coordinates.<br>Each value can also have a tilde (~), which indicates no change from the execution origin on that axis, or a tilde followed by a number (~5) to indicate the number of blocks away from the execution origin on that axis. | true      |
 | string  | Either a single word or text within "quotation marks".                                                                                                                                                                                                                             | true      |
 | message | Text that does not need to be in quotation marks.                                                                                                                                                                                                                                  | true      |
-| json    | JSON-formatted text.                                                                                                                                                                                                                                                               | true      |
+| json    | JSON-formatted text.                                                                                                                                                                                                                                                               | false     |
 | target  | Either a player name or a target selector.                                                                                                                                                                                                                                         | true      |
+| enum    | Enum registered by EnumManager or Default Vanilla Enums.                                                                                                                                                                                                                           | true      |
+**Note: `x y z` once have caret (`^`), the rest have to be caret otherwise a `BrokenSyntaxResult` would be returned!** <sub>table sucks with long descriptions</sub>
 ## 2. List of Parameters
+| Name                   | Type   | Return                                               |
+|------------------------|--------|------------------------------------------------------|
+| IntParameter           | int    | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| FloatParameter         | float  | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| PositionParameter      | x y z  | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| BlockPositionParameter | x y z  | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| TargetParameter        | target | `TargetResult` or `BrokenSyntaxResult` if failed     |
+| StringParameter        | string | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| TextParameter          | text   | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| EnumParameter          | enum   | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| BooleanParameter       | enum   | `ValueResult` or `BrokenSyntaxResult` if failed      |
