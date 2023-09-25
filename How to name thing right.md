@@ -18,7 +18,6 @@ original < >
 
 ∕ ⑊ ＼     /\
 
-<!--ts-->
 * [Installation](#installation)
 * [Usage](#usage)
     * [STDIN](#stdin)
@@ -34,9 +33,11 @@ original < >
 * [Docker](#docker)
     * [Local](#local)
     * [Public](#public)
-<!--te-->
 
 
+<ul>
+    <li>Item 2</li>
+</ul>
 
 
 

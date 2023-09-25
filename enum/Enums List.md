@@ -1,3 +1,10 @@
+[A - Understand Enums](#a---understand-enums)<br>
+[B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
+* [1. Register custom enum](#1-register-custom-enum)
+
+
+
+
 # A - Understand Enums
 In Minecraft Bedrock Edition, command enums refer to the predefined values or options that can be used as parameters in various commands. These enums are essentially a set of constants that represent different states, properties, or types within the game.
 
@@ -19,7 +26,7 @@ By using one of these enum values as an parameter in the command, you can change
 In summary, think of hard enums as static menus with fixed choices that don't change, while soft enums are dynamic menus that allow options to be modified without the need to resent AvailableCommands packet or restart the game.
 
 # B - How to use enum in Ovommand
-Before using Enum, you must have OvommandHook hooked to your plugin!
+Before using enum, you must have OvommandHook hooked to your plugin!
 ```php
 use galaxygames\ovommand\OvommandHook;
 
