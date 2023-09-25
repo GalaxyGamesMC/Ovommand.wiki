@@ -38,7 +38,15 @@ class TestCMD extends BaseCommand{
 | target  | Either a player name or a target selector.                                                                                                                                                                                                                                         | true      |
 | enum    | Enum registered by EnumManager or Default Vanilla Enums.                                                                                                                                                                                                                           | true      |
 **Note: `x y z` once have caret (`^`), the rest have to be caret otherwise a `BrokenSyntaxResult` would be returned!** <sub>table sucks with long descriptions</sub>
+
+
+
+
+
 ## 2. List of Parameters
+
+Table 1
+
 | Name                   | Type    | Return                                               |
 |------------------------|---------|------------------------------------------------------|
 | IntParameter           | int     | `ValueResult` or `BrokenSyntaxResult` if failed      |
@@ -50,6 +58,8 @@ class TestCMD extends BaseCommand{
 | TextParameter          | message | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | EnumParameter          | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | BooleanParameter       | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
+
+Table2
 
 <table>
     <thead>
@@ -63,7 +73,7 @@ class TestCMD extends BaseCommand{
         <tr>
             <td>IntParameter</td>
             <td>int</td>
-            <td rowspan=6>`ValueResult` or `BrokenSyntaxResult` if failed</td>
+            <td rowspan=6><code>ValueResult</code> or <code>BrokenSyntaxResult</code> if failed</td>
         </tr>
         <tr>
             <td>FloatParameter</td>
@@ -87,7 +97,7 @@ class TestCMD extends BaseCommand{
         <tr>
             <td>PositionParameter</td>
             <td rowspan=2>x y z</td>
-            <td rowspan=2>`CoordinateResult` or `BrokenSyntaxResult` if failed</td>
+            <td rowspan=2><code>CoordinateResult</code> or <code>BrokenSyntaxResult</code> if failed</td>
         </tr>
         <tr>
             <td>BlockPositionParameter</td>
@@ -95,7 +105,7 @@ class TestCMD extends BaseCommand{
         <tr>
             <td>TargetParameter</td>
             <td>target</td>
-            <td>`TargetResult` or `BrokenSyntaxResult` if failed</td>
+            <td><code>TargetResult</code> or <code>BrokenSyntaxResult</code> if failed</td>
         </tr>
     </tbody>
 </table>
