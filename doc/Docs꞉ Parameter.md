@@ -9,4 +9,4 @@ Eg:
 /difficulty <difficulty: int>
 ```
 
-$${\color{red}Red}$$
+$${\color{red}akdnalndkjandkajndkjnaskdnans}$$
