@@ -1,8 +1,14 @@
 # A - Understand Enums
 In Minecraft Bedrock Edition, command enums refer to the predefined values or options that can be used as parameters in various commands. These enums are essentially a set of constants that represent different states, properties, or types within the game.
 
+Enums are a way to group options together. There are two types of enums: hardcoded enum (or hard enum) and soft enum.
+
+A hard enum has a fixed list of options that cannot be changed while the program is running. It's like having a pre-set menu where you can only choose from the available items. Once the program starts, the options in a hard enum remain the same.
+
+On the other hand, a soft enum is more flexible. It allows you to change its options even when the program is running, without needing to refresh or update anything. It's like having a menu that can be modified on the go. With a soft enum, you don't need to send a new set of options every time you want to make a change.
+
 For example, let's say you want to use the `/gamemode` command to change a player's gamemode.
-The command syntax requires you to specify the game mode using values from an enum called `Gamemode`.
+The command syntax requires you to specify the game mode using values from a hard enum called `Gamemode`.
 In this case, the possible enum values would be:
 - `survival`: Represents the Survival game mode.
 - `creative`: Represents the Creative game mode.
@@ -10,12 +16,6 @@ In this case, the possible enum values would be:
 - `spectator`: Represents the Spectator game mode.
 
 By using one of these enum values as an parameter in the command, you can change a player's gamemode.
-
-Enums are a way to group options together. There are two types of enums: hardcoded enum (or hard enum) and soft enum.
-
-A hard enum has a fixed list of options that cannot be changed while the program is running. It's like having a pre-set menu where you can only choose from the available items. Once the program starts, the options in a hard enum remain the same.
-
-On the other hand, a soft enum is more flexible. It allows you to change its options even when the program is running, without needing to refresh or update anything. It's like having a menu that can be modified on the go. With a soft enum, you don't need to send a new set of options every time you want to make a change.
 
 In summary, think of hard enums as static menus with fixed choices that don't change, while soft enums are dynamic menus that allow options to be modified without the need to restart or update the program.
 
