@@ -1,18 +1,21 @@
-# How to use enum
+# A - How to use enum in Ovommand
+## 1. Register custom enum:
 
 
 
-# List of command enums:
-| Type                                                                                | Description                          | Is vanilla | Supported |
-|-------------------------------------------------------------------------------------|--------------------------------------|------------|-----------|
-| [`Boolean`](#boolean)                                                               | Boolean value                        | true       | true      |
-| [`GameMode`](#gamemode)                                                             | Minecraft Vanilla Gamemode           | true       | true      |
-| [`PocketMine GameMode`](#pocketmine-gamemode)                                       | PocketMine-MP Gamemode               | false      | true      |
-| [`Online Players`](#online-players)                                                 | All online players                   | false      | true      |
-| [`Entity Type`](#entity-type)                                                       | Specifies entity type within a world | true       | false     |
-| [`Block`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/block) | Minecraft blocks                     | true       | false     |
-| [`Item`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/item)   | Minecraft items                      | true       | false     |
-| [`Difficulty`](#difficulty)                                                         | The game difficulty                  | true       | false     |
+
+# B - List of command enums:
+| Type                                                                                                              | Description                                                                       | Is vanilla | Supported |
+|-------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|------------|-----------|
+| [`Boolean`](#boolean)                                                                                             | Boolean value                                                                     | true       | true      |
+| [`GameMode`](#gamemode)                                                                                           | Minecraft Vanilla Gamemode                                                        | true       | true      |
+| [`PocketMine GameMode`](#pocketmine-gamemode)                                                                     | PocketMine-MP Gamemode                                                            | false      | true      |
+| [`Online Players`](#online-players)                                                                               | All online players                                                                | false      | true      |
+| [`Entity Type`](#entity-type)                                                                                     | Specifies entity type within a world                                              | true       | false     |
+| [`Block`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/block)                               | Minecraft blocks                                                                  | true       | false     |
+| [`Item`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/item)                                 | Minecraft items                                                                   | true       | false     |
+| [`Entity Equipment Slot`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/entityequipmentslot) | Entity equipment slot                                                             | true       | false     |
+| [`Entity Events`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/entityevents)                | Must be one of the default entity events found in an entity's behavior JSON file. | true       | false     |
 ## Boolean
 Name: `Boolean`<br>
 Supported: Yes<br>
