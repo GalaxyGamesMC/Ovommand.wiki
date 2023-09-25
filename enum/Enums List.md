@@ -1,4 +1,4 @@
-# List of default command enums:
+# List of command enums:
 | Type                                          | Description                | Is vanilla | Supported |
 |-----------------------------------------------|----------------------------|------------|-----------|
 | [`Boolean`](#boolean)                         | Boolean value              | true       | true      |
@@ -7,6 +7,7 @@
 | [`Online Players`](#pocketmine-gamemode)      | PocketMine-MP Gamemode     | false      | true      |
 ## Boolean
 Name: `Boolean`<br>
+Supported: Yes<br>
 Ovommand: [DefaultEnums::BOOLEAN](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)<br>
 Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/boolean)
 
@@ -16,6 +17,7 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 | `false` |         | false |
 ## GameMode
 Name: `GameMode`<br>
+Supported: Yes<br>
 Ovommand: [DefaultEnums::VANILLA_GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 | Name        | Aliases | Value                                                                                                  |
@@ -26,6 +28,7 @@ Ovommand: [DefaultEnums::VANILLA_GAMEMODE](https://github.com/GalaxyGamesMC/Ovom
 | `survival`  | `s`     | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## PocketMine GameMode
 Name: `PMGameMode`<br>
+Supported: Yes<br>
 Ovommand: [DefaultEnums::GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 | Name        | Show aliases | Hidden aliases | Value                                                                                                  |
@@ -36,6 +39,8 @@ Ovommand: [DefaultEnums::GAMEMODE](https://github.com/GalaxyGamesMC/Ovommand/blo
 | `survival`  | `s`          | `0`            | [`Gamemode::SURVIVAL()`](https://github.com/pmmp/PocketMine-MP/blob/main/src/player/GameMode.php#L40)  |
 ## Online players
 Name: `OnlinePlayers`<br>
+Supported: Yes<br>
 Ovommand: [DefaultEnums::ONLINE_PLAYER](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php)
 
 Show all online players
+## 
