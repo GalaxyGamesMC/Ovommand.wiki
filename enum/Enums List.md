@@ -5,8 +5,6 @@
 | [`GameMode`](#gamemode)                       | Minecraft Vanilla Gamemode | true       | true      |
 | [`PocketMine GameMode`](#pocketmine-gamemode) | PocketMine-MP Gamemode     | false      | true      |
 | [`Online Players`](#pocketmine-gamemode)      | PocketMine-MP Gamemode     | false      | true      |
-
-# Values
 ## Boolean
 | Name    | Aliases | Value |
 |---------|---------|-------|
