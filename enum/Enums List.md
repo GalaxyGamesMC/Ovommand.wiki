@@ -1,11 +1,12 @@
 [A - Understand Enums](#a---understand-enums)<br>
 [B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
 ⠀⠀[1. Register custom enum](#1-register-custom-enum)<br>
-⠀⠀[2. Register custom enum](#1-register-custom-enum)<br>
+⠀⠀[2. How to add Enum Parameter to my Command](#2-how-to-add-enum-parameter-to-my-command)<br>
 [C - List of command enums](#c---list-of-command-enums)<br>
-
-
-
+⠀⠀[Boolean](#boolean)<br>
+⠀⠀[Vanilla Gamemode](#gamemode)<br>
+⠀⠀[PocketMine Gamemode](#pocketmine-gamemode)<br>
+⠀⠀[Online players](#online-players)
 # A - Understand Enums
 In Minecraft Bedrock Edition, command enums refer to the predefined values or options that can be used as parameters in various commands. These enums are essentially a set of constants that represent different states, properties, or types within the game.
 
@@ -35,18 +36,84 @@ $enumManager = OvommandHook::getInstance()->getEnumMananger();
 or
 $enumManager = EnumManager::getInstance();
 ```
-## 1. Register custom enum:
+## 1. Getting with custom enum:
+#### Hard Enum
 ```php
 $inputValues = [
     "meow" => "cat",
     "goof" => "dog"
 ];
-```
-The `$inputValues` is an array where the keys are the thing that gives you hints ingame and the values are returned when that key got chosen
-```php
-$enumManager->register(new HardEnum("myEnum", $values));
-```
 
+$showAliases = [
+    "meow" => ["purr", "nyan"],
+    "goof" => "bark"
+];
+
+$hiddenAliases = [
+    "goof" => "grr"
+];
+$enum = new HardEnum("myEnum", $values, $hiddenAliases, $showAliases);
+$enumManager->register($enum);
+$enum->getValue("bark"); //dog
+
+```
+The `$inputValues` is an array where the keys are the thing that gives you hints ingame and the values are returned when that key got chosen.<br>
+The `$showAliases` is an array where these show aliases will be shown along with `$inputValues` and return the correct value.<br>
+The `$hiddenAliases` is an array where these hidden aliases won't be shown to hints but still return the correct value.<br>
+Eg:
+- If `meow` got inputted, `cat` will be returned.<br>
+- If `goof` got inputted, `dog` will be returned.<br>
+- If `grr` got inputted, `dog` will be returned.<br>
+- If `purr` got inputted, `dog` will be returned.<br>
+
+#### Soft Enum
+Soft Enum is pretty much the same as Hard Enum, but they can change, remove or add, or event re-set the whole values list.
+```php
+$inputValues = [
+    "true" => true,
+    "false" => false
+];
+
+$showAliases = [
+    "true" => "yes",
+    "false" => "no"
+];
+
+$enum = new Soft("myEnum", $values, [], $showAliases);
+$enumManager->register($enum);
+$enum->addValue("none", null);
+$enum->addValues(["a1" => 1, "a2" => 2, "a3" => 3, "a4" => 4]);
+$enum->removeValue("none");
+$enum->removeValue("a2", "a4");
+$enum->removeValues(["a1"]);
+$enum->getValue("yes"); //true
+$enum->changeValue("true", "very true");
+$enum->getValue("yes"); //very true
+```
+#### Default Enums
+[Default Enums](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/enum/DefaultEnums.php) is just a list of supported enums by default in Ovommand. You can use easily using this following codes:
+```php
+$defaultEnum1 = $enumManager->getSoftEnum(DefaultEnums::ONLINE_PLAYER); //Get online players
+$defaultEnum2 = $enumManager->getEnum(DefaultEnums::BOOLEAN);
+//do things with it?
+```
+## 2. How to add Enum Parameter to my Command
+Firstly, you must be sure have read and know how to register an Ovommand's command. If then, the job is pretty much straight forward and should be easy ;)
+```php
+class TestCommand extends BaseCommand{
+    public function prepare() : void{
+		$this->registerParameters(0,
+			new EnumParameter("first", DefaultEnums::ONLINE_PLAYER),
+			new EnumParameter("second", DefaultEnums::BOOLEAN),
+		);
+	}
+	
+	public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{
+	    // $args
+	}
+}
+```
+// TODO: UPDATE DOCS LATER
 
 # C - List of command enums:
 | Type                                                                                                              | Description                                                                       | Is vanilla  | Supported |
