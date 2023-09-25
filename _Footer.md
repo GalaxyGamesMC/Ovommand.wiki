@@ -1,2 +1,2 @@
-| [Back to top](#) | [Back to source code](https://github.com/GalaxyGamesMC/Ovommand) |
-|------------------|------------------------------------------------------------------|
+| [Home](https://github.com/GalaxyGamesMC/Ovommand/wiki) | [Back to top](#) | [Parser]() | [Enums]() | [Parameters]() | [FQA]() |
+|--------------------------------------------------------|------------------|------------|-----------|----------------|---------|
