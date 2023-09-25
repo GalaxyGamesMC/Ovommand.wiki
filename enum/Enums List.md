@@ -1,10 +1,30 @@
-# A - How to use enum in Ovommand
+# A - Understand Enums
+
+
+
+# B - How to use enum in Ovommand
+Before using Enum, you must have OvommandHook hooked to your plugin!
+```php
+use galaxygames\ovommand\OvommandHook;
+
+$enumManager = OvommandHook::getInstance()->getEnumMananger();
+or
+$enumManager = EnumManager::getInstance();
+```
 ## 1. Register custom enum:
+```php
+$inputValues = [
+    "meow" => "cat",
+    "goof" => "dog"
+];
+```
+The `$inputValues` is an array where the keys is the thing that give you hints ingame and the values are returned when that key got choosen
+```php
+$enumManager->register(new HardEnum("myEnum", $values));
+```
 
 
-
-
-# B - List of command enums:
+# C - List of command enums:
 | Type                                                                                                              | Description                                                                       | Is vanilla | Supported |
 |-------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|------------|-----------|
 | [`Boolean`](#boolean)                                                                                             | Boolean value                                                                     | true       | true      |
