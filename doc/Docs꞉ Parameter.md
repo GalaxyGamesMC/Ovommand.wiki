@@ -37,6 +37,7 @@ class TestCMD extends BaseCommand{
 | json    | JSON-formatted text.                                                                                                                                                                                                                                                               | false     |
 | target  | Either a player name or a target selector.                                                                                                                                                                                                                                         | true      |
 | enum    | Enum registered by EnumManager or Default Vanilla Enums.                                                                                                                                                                                                                           | true      |
+
 **Note: `x y z` once have caret (`^`), the rest have to be caret otherwise a `BrokenSyntaxResult` would be returned!** <sub>table sucks with long descriptions</sub>
 
 ## 2. List of Parameters
