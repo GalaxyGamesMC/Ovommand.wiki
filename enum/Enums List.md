@@ -1,3 +1,7 @@
+# How to use enum
+
+
+
 # List of command enums:
 | Type                                                                                | Description                          | Is vanilla | Supported |
 |-------------------------------------------------------------------------------------|--------------------------------------|------------|-----------|
@@ -164,6 +168,7 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 Name: `Difficulty`<br>
 Supported: No<br>
 Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/difficulty)
+<details> <summary>Show table</summary>
 
 | Name       | Aliases | Value    |
 |------------|---------|----------|
@@ -171,3 +176,4 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 | `easy`     | `e` `1` | Easy     |
 | `normal`   | `n` `2` | Normal   |
 | `hard`     | `h` `3` | Hard     |
+</details>
