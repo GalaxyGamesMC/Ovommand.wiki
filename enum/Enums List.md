@@ -1,11 +1,14 @@
 # List of command enums:
-| Type                                          | Description                | Is vanilla | Supported |
-|-----------------------------------------------|----------------------------|------------|-----------|
-| [`Boolean`](#boolean)                         | Boolean value              | true       | true      |
-| [`GameMode`](#gamemode)                       | Minecraft Vanilla Gamemode | true       | true      |
-| [`PocketMine GameMode`](#pocketmine-gamemode) | PocketMine-MP Gamemode     | false      | true      |
-| [`Online Players`](#pocketmine-gamemode)      | PocketMine-MP Gamemode     | false      | true      |
-| [`Entity Type`](#entity-type)                 | PocketMine-MP Gamemode     | true       | false     |
+| Type                                                                                | Description                          | Is vanilla | Supported |
+|-------------------------------------------------------------------------------------|--------------------------------------|------------|-----------|
+| [`Boolean`](#boolean)                                                               | Boolean value                        | true       | true      |
+| [`GameMode`](#gamemode)                                                             | Minecraft Vanilla Gamemode           | true       | true      |
+| [`PocketMine GameMode`](#pocketmine-gamemode)                                       | PocketMine-MP Gamemode               | false      | true      |
+| [`Online Players`](#online-players)                                                 | All online players                   | false      | true      |
+| [`Entity Type`](#entity-type)                                                       | Specifies entity type within a world | true       | false     |
+| [`Block`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/block) | Minecraft blocks                     | true       | false     |
+| [`Item`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/item)   | Minecraft items                      | true       | false     |
+| [`Difficulty`](#difficulty)                                                         | The game difficulty                  | true       | false     |
 ## Boolean
 Name: `Boolean`<br>
 Supported: Yes<br>
@@ -156,3 +159,15 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 | `minecraft:fireworks_rocket`       | `fireworks_rocket`       | Fireworks Rocket       |
 | `minecraft:npc`                    | `npc`                    | NPC                    |
 </details>
+
+## Difficulty
+Name: `Difficulty`<br>
+Supported: No<br>
+Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/difficulty)
+
+| Name       | Aliases | Value    |
+|------------|---------|----------|
+| `peaceful` | `p` `0` | Peaceful |
+| `easy`     | `e` `1` | Easy     |
+| `normal`   | `n` `2` | Normal   |
+| `hard`     | `h` `3` | Hard     |
