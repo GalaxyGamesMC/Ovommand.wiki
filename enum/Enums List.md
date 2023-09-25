@@ -49,7 +49,7 @@ Name: `EntityType`<br>
 Supported: No<br>
 Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/entitytype)
 > **Important**
-> The list of entities may change rapidly due to game updates. The following table should not be used for application purposes, but rather as a temporary reference.
+> ❗The list of entities may change rapidly due to game updates. The following table should not be used for application purposes, but rather as a temporary reference.
 
 | Name                               | Aliases                  | Value                  |
 |------------------------------------|--------------------------|------------------------|
