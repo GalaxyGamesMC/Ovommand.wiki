@@ -1,1 +1,6 @@
-LOL COLON
+LOL COLON *∗＊﹡⁎
+
+꞉ :
+˂ ˃
+
+< >
