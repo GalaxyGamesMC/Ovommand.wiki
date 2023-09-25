@@ -25,7 +25,8 @@ class TestCMD extends BaseCommand{
 //TODO: UPDATE LATER
 //NOTE: FAILED EXAMPLE
 ```
-# B - List of Parameters Type:
+# B - Parameters:
+## 1. Input types
 | Type    | Description                                                                                                                                                                                                                                                                        | Supported |
 |---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | int     | A 32-bit `integer`, (1, 2, 3, -1, 21).                                                                                                                                                                                                                                             | true      |
@@ -35,3 +36,4 @@ class TestCMD extends BaseCommand{
 | message | Text that does not need to be in quotation marks.                                                                                                                                                                                                                                  | true      |
 | json    | JSON-formatted text.                                                                                                                                                                                                                                                               | true      |
 | target  | Either a player name or a target selector.                                                                                                                                                                                                                                         | true      |
+## 2. List of Parameters
