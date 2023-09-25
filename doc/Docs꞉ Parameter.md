@@ -39,14 +39,63 @@ class TestCMD extends BaseCommand{
 | enum    | Enum registered by EnumManager or Default Vanilla Enums.                                                                                                                                                                                                                           | true      |
 **Note: `x y z` once have caret (`^`), the rest have to be caret otherwise a `BrokenSyntaxResult` would be returned!** <sub>table sucks with long descriptions</sub>
 ## 2. List of Parameters
-| Name                   | Type   | Return                                               |
-|------------------------|--------|------------------------------------------------------|
-| IntParameter           | int    | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| FloatParameter         | float  | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| PositionParameter      | x y z  | `CoordinateResult` or `BrokenSyntaxResult` if failed |
-| BlockPositionParameter | x y z  | `CoordinateResult` or `BrokenSyntaxResult` if failed |
-| TargetParameter        | target | `TargetResult` or `BrokenSyntaxResult` if failed     |
-| StringParameter        | string | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| TextParameter          | text   | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| EnumParameter          | enum   | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| BooleanParameter       | enum   | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| Name                   | Type    | Return                                               |
+|------------------------|---------|------------------------------------------------------|
+| IntParameter           | int     | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| FloatParameter         | float   | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| PositionParameter      | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| BlockPositionParameter | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| TargetParameter        | target  | `TargetResult` or `BrokenSyntaxResult` if failed     |
+| StringParameter        | string  | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| TextParameter          | message | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| EnumParameter          | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| BooleanParameter       | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Return</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>IntParameter</td>
+            <td>int</td>
+            <td rowspan=6>`ValueResult` or `BrokenSyntaxResult` if failed</td>
+        </tr>
+        <tr>
+            <td>FloatParameter</td>
+            <td>float</td>
+        </tr>
+        <tr>
+            <td>StringParameter</td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td>TextParameter</td>
+            <td>message</td>
+        </tr>
+        <tr>
+            <td>EnumParameter</td>
+            <td rowspan=2>enum</td>
+        </tr>
+        <tr>
+            <td>BooleanParameter</td>
+        </tr>
+        <tr>
+            <td>PositionParameter</td>
+            <td rowspan=2>x y z</td>
+            <td rowspan=2>`CoordinateResult` or `BrokenSyntaxResult` if failed</td>
+        </tr>
+        <tr>
+            <td>BlockPositionParameter</td>
+        </tr>
+        <tr>
+            <td>TargetParameter</td>
+            <td>target</td>
+            <td>`TargetResult` or `BrokenSyntaxResult` if failed</td>
+        </tr>
+    </tbody>
+</table>
