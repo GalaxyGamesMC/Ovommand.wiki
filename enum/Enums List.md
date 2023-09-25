@@ -1,10 +1,8 @@
 [A - Understand Enums](#a---understand-enums)<br>
 [B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
-* [1. Register custom enum](#1-register-custom-enum)
-* [2. Register custom enum](#1-register-custom-enum)
-
-[C - List of command enums](#c---list-of-command-enums)
-
+⠀⠀[1. Register custom enum](#1-register-custom-enum)<br>
+⠀⠀[2. Register custom enum](#1-register-custom-enum)<br>
+[C - List of command enums](#c---list-of-command-enums)<br>
 
 
 
