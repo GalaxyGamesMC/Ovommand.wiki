@@ -43,6 +43,7 @@ cURL
 D
 ```d
 /difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: string> [hi: int]
 /difficulty <difficulty: string> hello
 ```
 
