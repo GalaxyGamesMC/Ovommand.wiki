@@ -53,7 +53,7 @@ class TestCMD extends BaseCommand{
 | PositionParameter      | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
 | BlockPositionParameter | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
 | TargetParameter        | target  | `TargetResult` or `BrokenSyntaxResult` if failed     |
-
+<!---
 Table2
 
 <table>
@@ -104,3 +104,4 @@ Table2
         </tr>
     </tbody>
 </table>
+-->
