@@ -94,3 +94,24 @@ side of this page.<br>
 
 
 # installation
+
+```xml
+/difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: string> hello
+```
+```yml
+/difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: string> hello
+```
+```regexp
+/difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: string> hello
+```
+```html
+/difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: string> hello
+```
+Not working: MD, CPP, PYTHON, RUBY, abap, ada perl postscript r scheme text tex xslt vim cs cURL cs
+```sh
+/difficulty <difficulty: string>
+```
