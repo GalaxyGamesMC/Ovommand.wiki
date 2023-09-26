@@ -89,11 +89,7 @@ class TextTable{
 	private function renderDelimiter() : string{
 		$res = '|';
 		foreach ($this->len as $key => $l) {
-			$res .=
-				(isset($this->align[$key]) && ($this->align[$key] === 'C' || $this->align[$key] === 'L')
-					? ':' : ' ') . str_repeat('-', $l) .
-				(isset($this->align[$key]) && ($this->align[$key] === 'C' || $this->align[$key] === 'R')
-					? ':' : ' ') . '|';
+			$res .= (isset($this->align[$key]) && ($this->align[$key] === 'C' || $this->align[$key] === 'L') ? ':' : ' ') . str_repeat('-', $l) . (isset($this->align[$key]) && ($this->align[$key] === 'C' || $this->align[$key] === 'R') ? ':' : ' ') . '|';
 		}
 		return $res . "\n";
 	}
