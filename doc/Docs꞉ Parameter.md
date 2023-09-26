@@ -1,3 +1,10 @@
+[A - Getting started with Parameters](#a---getting-started-with-parameters)<br>
+[B - Parameters & Overloads](#b---parameters--overloads)<br>
+⠀⠀[1. Input types](#1-input-types)<br>
+⠀⠀[2. List of Parameters](#2-list-of-parameters)<br>
+⠀⠀[3. Overloads](#3-overloads)<br>
+[C - How to add parameter to your commands](#c---how-to-add-parameter-to-your-commands)<br>
+⠀⠀- [Meow](#)<br>
 # A - Getting started with Parameters
 In PocketMine-MP, CommandParameter represents a single parameter of the command overload; it accepts a certain type of input value.
 It has a name and type that has auto-complete and displays client-side when the player enters commands.
@@ -25,7 +32,7 @@ class TestCMD extends BaseCommand{
 //TODO: UPDATE LATER
 //NOTE: FAILED EXAMPLE
 ```
-# B - Parameters:
+# B - Parameters & Overloads:
 ## 1. Input types
 | Type    | Description                                                                                                                                                                                                                                                                        | Supported |
 |---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
@@ -105,3 +112,7 @@ Table2
     </tbody>
 </table>
 -->
+
+## 3. Overloads
+
+# C - How to add parameter to your commands
