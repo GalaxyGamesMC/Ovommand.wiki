@@ -42,19 +42,17 @@ class TestCMD extends BaseCommand{
 
 ## 2. List of Parameters
 
-Table 1
-
 | Name                   | Type    | Return                                               |
 |------------------------|---------|------------------------------------------------------|
 | IntParameter           | int     | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | FloatParameter         | float   | `ValueResult` or `BrokenSyntaxResult` if failed      |
-| PositionParameter      | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
-| BlockPositionParameter | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
-| TargetParameter        | target  | `TargetResult` or `BrokenSyntaxResult` if failed     |
 | StringParameter        | string  | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | TextParameter          | message | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | EnumParameter          | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
 | BooleanParameter       | enum    | `ValueResult` or `BrokenSyntaxResult` if failed      |
+| PositionParameter      | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| BlockPositionParameter | x y z   | `CoordinateResult` or `BrokenSyntaxResult` if failed |
+| TargetParameter        | target  | `TargetResult` or `BrokenSyntaxResult` if failed     |
 
 Table2
 
