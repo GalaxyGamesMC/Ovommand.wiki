@@ -2,6 +2,7 @@
 declare(strict_types=1);
 
 $text = "/difficulty <difficulty: string> [hi: meow]
+/difficulty <difficulty: bool> [hi: int]
 /difficulty <difficulty: string> hello";
 
 $langs = [
