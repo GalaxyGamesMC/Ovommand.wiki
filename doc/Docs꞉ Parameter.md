@@ -12,7 +12,7 @@ It has a name and type that has auto-complete and displays client-side when the 
 With Ovommand, parameters are divided into separate classes that integrate support features and parse the received command results into data automatically.<br>
 Eg: <!---For coloring purpose :)-->
 ```scala
-/difficulty <difficulty: string>
+/difficulty <difficulty: string> [test: bool]
 /difficulty <difficulty: int>
 ```
 where `/difficulty` is the command name with the slash, `difficulty` is the name of the parameter and (`int` or `string`) is the type of that parameter.
