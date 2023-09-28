@@ -4,7 +4,7 @@ Introducing [Ovommand](https://github.com/GalaxyGamesMC/Ovommand), a normal fram
 
 Before you start using it, you should read through the DOCS a bit so you can take full advantage of Ovommand's functions!
 
-https://learn.microsoft.com/en-us/minecraft/creator/commands/commands
-https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction
-https://wiki.bedrock.dev/commands/selectors.html
+https://learn.microsoft.com/en-us/minecraft/creator/commands/commands <br>
+https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction <br>
+https://wiki.bedrock.dev/commands/selectors.html <br>
 
