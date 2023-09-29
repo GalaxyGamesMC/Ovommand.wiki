@@ -129,6 +129,7 @@ class TestCommand extends BaseCommand{
 | [`Entity Equipment Slot`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/entityequipmentslot) | Entity equipment slot                                                             |    true    |   false   |
 | [`Entity Events`](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/entityevents)                | Must be one of the default entity events found in an entity's behavior JSON file. |    true    |   false   |
 | `Biome`]                                                                                                          | Show all biomes in Minecraft                                                      |    true    |   false   |
+| `Title raw set`]                                                                                                  | Show all title raw set                                                            |    true    |   false   |
 ## Boolean
 Name: `Boolean`<br>
 Supported: Yes<br>
