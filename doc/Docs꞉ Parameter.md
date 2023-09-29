@@ -119,6 +119,8 @@ Table2
 # C - Parameter priority
 Some parameters have higher priority than others with the auto-complete & hint. This is mostly a bug that mojang dont bother to fix. Have fun and suffer C:
 
+you can make a bug report and hope for the best...
+
 Eg: <br>
 Target has higher priority than a lot of parameters <br>
 String has higher priority than some <br>
