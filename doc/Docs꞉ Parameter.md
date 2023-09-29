@@ -124,6 +124,7 @@ you can make a bug report and hope for the best...
 Eg: <br>
 Target has higher priority than a lot of parameters <br>
 String has higher priority than some <br>
+Position has equal priority to String <br>
 
 In short, those parameters require data-type input such as int, string, etc... most likely to have higher priority than those which have hardcoded value<br>
 
