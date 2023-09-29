@@ -3,7 +3,8 @@
 ⠀⠀[1. Input types](#1-input-types)<br>
 ⠀⠀[2. List of Parameters](#2-list-of-parameters)<br>
 ⠀⠀[3. Overloads](#3-overloads)<br>
-[C - How to add parameter to your commands](#c---how-to-add-parameter-to-your-commands)<br>
+[C - Parameter priority [Important]](#c---parameter-priority)<br>
+[D - How to add parameter to your commands](#d---how-to-add-parameter-to-your-commands)<br>
 ⠀⠀- [Meow](#)<br>
 # A - Getting started with Parameters
 In PocketMine-MP, CommandParameter represents a single parameter of the command overload; it accepts a certain type of input value.
@@ -115,4 +116,15 @@ Table2
 
 ## 3. Overloads
 
-# C - How to add parameter to your commands
+# C - Parameter priority
+Some parameters have higher priority than other ingame with the auto-complete & hint. This is mostly a bug that mojang dont bother to fix. Have fun and suffer C:
+
+Eg: <br>
+Target has higher priority than a lot of parameters <br>
+String has higher priority than some <br>
+
+In short, those parameters require data-type input such as int, string, etc... most likely to have higher priority than those which have hardcoded value<br>
+
+TODO: Make a list for this issue
+
+# D - How to add parameter to your commands
