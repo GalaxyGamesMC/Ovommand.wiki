@@ -131,4 +131,4 @@ In short, those parameters require data-type input such as int, string, etc... m
 TODO: Make a list for this issue
 
 # D - How to add parameter to your commands
-
+Read [Docs꞉ Getting Started with Ovommand.md](Docs%EA%9E%89%20Getting%20Started%20with%20Ovommand.md)
