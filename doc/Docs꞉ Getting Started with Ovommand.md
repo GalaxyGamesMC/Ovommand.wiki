@@ -23,7 +23,7 @@ Parameters []CommandParameter
 ⠀⠀[3. Register command to server](#3-register-command-to-server)<br>
 [B - Links](#b---links)
 # A - How to use Ovommand
-If you have experience with Commando before, you can easily use this framework. The structure is kinda similar in a way, ~~cuz I copy it~~.
+If you have experience with Commando before, you can easily use this framework. The structure is kinda similar in a way.
 
 ## 1. Hook Ovommand to your plugin
 ```php
