@@ -117,7 +117,7 @@ Table2
 ## 3. Overloads
 
 # C - Parameter priority
-Some parameters have higher priority than others with the auto-complete & hint. This is mostly a bug that mojang dont bother to fix. Have fun and suffer C:
+Some parameters have higher priority than others with the auto-complete & hint. This is mostly a bug that mojang don't bother to fix. Have fun and suffer C:
 
 you can make a bug report and hope for the best...
 
