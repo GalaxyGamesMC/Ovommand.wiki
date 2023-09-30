@@ -5,5 +5,5 @@
 * [Enums Documents](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum)
 * [~~Results Documents~~](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Result)
 <br><br>
-* [FAQ-General](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-General)
-* [~~FAQ-Supports~~](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-Supports)
+* [General FAQ](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-General)
+* [~~Supports FAQ~~](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-Supports)
