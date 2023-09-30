@@ -81,7 +81,14 @@ use pocketmine\plugin\PluginBase;
 class TestPlugin extends PluginBase{
     protected function onEnable() : void{
         OvommandHook::register($this);
-        
+        $this->getServer()->getCommandMap()->register("ovo", new TestCommand($this, "test", "Test ovo command", aliases: ["t", "ovo"]));
     }
 }
 ```
+## 4. Links
+<p align="center">
+<a href="https://github.com/idumpster/OvoTest">Demo plugin</a><br>
+<a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter">⠀Doc: Parameter⠀</a>⠀
+<a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum">⠀Doc: Enum⠀</a>⠀
+<a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Result">⠀Doc: Result⠀</a>⠀
+</p>
