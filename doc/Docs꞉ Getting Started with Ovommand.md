@@ -90,8 +90,8 @@ class TestPlugin extends PluginBase{
 ```
 
 # B - Links
-<p align="center"><a href="https://github.com/idumpster/OvoTest">Demo plugin</a><br></p>
 <p align="center">
+<a href="https://github.com/idumpster/OvoTest">Demo plugin</a><br>
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter">Doc: Parameter</a>⠀
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum">Doc: Enum</a>⠀
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Result">Doc: Result</a>⠀⠀⠀
