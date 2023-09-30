@@ -16,7 +16,7 @@ Parameters []CommandParameter
 
 
 
-
+[Hello](#a-basecommand)
 
 
 # A - How to use Ovommand
@@ -28,26 +28,60 @@ use pocketmine\plugin\PluginBase;
 
 class TestPlugin extends PluginBase{
     protected function onEnable() : void{
-		OvommandHook::register($this);
+        OvommandHook::register($this);
     }
 }
 ```
 MSG MSG
 ## 2. Create command/subCommand class
+Source: <br>
+[BaseCommand](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/BaseCommand.php#L16)<br>
+[BaseSubCommand](https://github.com/GalaxyGamesMC/Ovommand/blob/main/src/galaxygames/ovommand/BaseSubCommand.php#L22)
 
 ```php
-use galaxygames\ovommand\BaseCommand;use galaxygames\ovommand\BaseSubCommand;
+use galaxygames\ovommand\BaseCommand;
+use galaxygames\ovommand\BaseSubCommand;
+
 class TestCommand extends BaseCommand{
     public function setup() : void{
-		$this->registerSubCommand(new TestSubCommand("sub1", "this"));
-		$this->registerSubCommand(new TestSubCommand("sub2"));
-	}
+        $this->registerSubCommand(new TestSubCommand("sub1", ));
+        $this->registerSubCommand(new TestSubCommand("sub2"));
+    }
+
+    public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{}
 }
 
-class TestSubCommand extends BaseSubCommand{}
+class TestSubCommand extends BaseSubCommand{
+    public function setup() : void{}
+
+    public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{}
+}
 ```
 you can register ~~infinite~~ sub commands to sub command itself too `C:`
+
 ```php
+class TestSubCommand extends BaseSubCommand{
+    public function setup() : void{
+        $this->registerSubCommand(new TestSubCommand("subSub"));
+    }
+    
+    public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{}
+}
 
+class TestSubSubCommand extends BaseSubCommand{
+    protected function setup() {}
+    
+    public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{}
+}
 ```
+## 3. Register command to server
+```php
+use pocketmine\plugin\PluginBase;
 
+class TestPlugin extends PluginBase{
+    protected function onEnable() : void{
+        OvommandHook::register($this);
+        
+    }
+}
+```
