@@ -131,3 +131,4 @@ In short, those parameters require data-type input such as int, string, etc... m
 TODO: Make a list for this issue
 
 # D - How to add parameter to your commands
+
