@@ -98,20 +98,20 @@ $defaultEnum2 = $enumManager->getEnum(DefaultEnums::BOOLEAN);
 //do things with it?
 ```
 ## 2. How to add Enum Parameter to my Command
+Read [Docs꞉ Getting Started with Ovommand](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand) & [Docs꞉ Parameter](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter) before continuing with these following steps.
+
 Firstly, you must be sure have read and know how to register an Ovommand's command. If then, the job is pretty much straight forward and should be easy ;)
 ```php
 class TestCommand extends BaseCommand{
-    public function prepare() : void{
-		$this->registerParameters(0,
-			new EnumParameter("first", DefaultEnums::ONLINE_PLAYER),
-			new EnumParameter("second", DefaultEnums::BOOLEAN),
-			new EnumParameter("third", "myEnum")
-		);
-	}
-	
-	public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{
-	    // $args
-	}
+    public function setup() : void{
+        $this->registerParameters(0,
+            new EnumParameter("first", DefaultEnums::ONLINE_PLAYER),
+            new EnumParameter("second", DefaultEnums::BOOLEAN),
+            new EnumParameter("third", "myEnum")
+        );
+    }
+    
+    public function onRun(CommandSender $sender, string $label, array $args, string $preLabel = "") : void{}
 }
 ```
 // TODO: UPDATE DOCS LATER
