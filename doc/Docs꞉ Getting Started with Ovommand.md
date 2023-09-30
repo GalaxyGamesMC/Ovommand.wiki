@@ -1,3 +1,5 @@
+<details><summary>⠀</summary>
+
 MEOW
 ====
 
@@ -13,12 +15,13 @@ Chaining bool
 // usage of the command when this overload is applied.
 Parameters []CommandParameter
 }
+</details>
 
-
-
-[Hello](#a-basecommand)
-
-
+[A - How to use Ovommand](#a---how-to-use-ovommand)<br>
+⠀⠀[1. Hook Ovommand to your plugin](#1-hook-ovommand-to-your-plugin)<br>
+⠀⠀[2. Create command/subCommand class](#2-create-commandsubcommand-class)<br>
+⠀⠀[3. Register command to server](#3-register-command-to-server)<br>
+[B - Links](#b---links)
 # A - How to use Ovommand
 If you have experience with Commando before, you can easily use this framework. The structure is kinda similar in a way, ~~cuz I copy it~~.
 
@@ -86,7 +89,7 @@ class TestPlugin extends PluginBase{
 }
 ```
 
-## 4. Links
+# B - Links
 <p align="center"><a href="https://github.com/idumpster/OvoTest">Demo plugin</a><br></p>
 <p align="center">
 <a href="https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter">Doc: Parameter</a>⠀
