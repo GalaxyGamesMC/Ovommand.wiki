@@ -10,8 +10,8 @@
 
 <p align="left">
 <a><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idumpster/image/main/ovommand/white/ovommand_tired_white.svg" width="65" height="55">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idumpster/image/main/ovommand/black/ovommand_tired_black.svg" width="65" height="55">
-  <img alt="ovo_logo" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/blue/ovommand_tired_blue.svg" width="125" height="125">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand_tired.svg" width="65" height="55">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand_tired.svg" width="65" height="55">
+  <img alt="ovo_logo" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/blue/ovommand_tired.svg" width="65" height="65">
 </picture></a><br>
 </p>
