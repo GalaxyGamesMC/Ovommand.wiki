@@ -2,7 +2,8 @@
 [B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
 ⠀⠀[1. Getting with custom enum](#1-getting-with-custom-enum)<br>
 ⠀⠀[2. How to add Enum Parameter to my Command](#2-how-to-add-enum-parameter-to-my-command)<br>
-[C - List of command enums](#c---list-of-command-enums)<br>
+[C - Shared global enum manager](#c---shared-global-enum-manager)<br>
+[C - List of command enums](#d---list-of-command-enums)<br>
 ⠀⠀- [Boolean](#boolean)<br>
 ⠀⠀- [Vanilla Gamemode](#gamemode)<br>
 ⠀⠀- [PocketMine Gamemode](#pocketmine-gamemode)<br>
@@ -115,8 +116,11 @@ class TestCommand extends BaseCommand{
 }
 ```
 // TODO: UPDATE DOCS LATER
+# C - Shared global enum manager
+## 1. What is shared global enum manager
+It's the 
 
-# C - List of command enums:
+# D - List of command enums:
 | Type                                                                                                              | Description                                                                       | Is vanilla | Supported |
 |-------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|:----------:|:---------:|
 | [`Boolean`](#boolean)                                                                                             | Boolean value                                                                     |    true    |   true    |
