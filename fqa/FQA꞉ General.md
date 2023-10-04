@@ -23,6 +23,6 @@ After doing that, you can use the enum normally without getting crashes if the e
 No, but you can change soft enum enums...
 
 <div align="center">
-<img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/ovommand_stupon.svg" width="65" height="65"><br>
+<img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
 <sub>This wiki is under construction....</sub>
 </div>
