@@ -1,5 +1,3 @@
-MEOW
-
 # Enums
 ### 1. How to use enums from other plugins?
 Enums are only registered when the enum's OvommandHook is registered. Assuming the other plugin registers Ovommand properly, you need the other plugin to load before your plugin is loaded. To do this, add a new tag to `plugin.yml`, named `depend`
