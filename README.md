@@ -1235,3 +1235,8 @@ This software is licensed under the [MIT license](https://opensource.org/license
 <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
 <sub>This wiki page is not taken part in the wiki....</sub>
 </div><hr>
+
+<hr width="50%" color="green" size="50px" align="right" />
+
+
+<hr width="50%" color="green" size="100px"/>
