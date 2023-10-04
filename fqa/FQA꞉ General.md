@@ -23,3 +23,8 @@ After doing that, you can use the enum normally without getting crashes if the e
 
 ### 2. Can you overwrite default enums?
 No, but you can change soft enum enums...
+
+<div align="center">
+<img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/yellow/ovommand_stupon_yellow.svg" width="65" height="65"><br>
+<sub>This wiki is under construction....</sub>
+</div>

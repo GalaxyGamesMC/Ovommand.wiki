@@ -115,3 +115,8 @@ Not working: MD, CPP, PYTHON, RUBY, abap, ada perl postscript r scheme text tex 
 ```sh
 /difficulty <difficulty: string>
 ```
+
+<div align="center">
+<img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/yellow/ovommand_stupon_yellow.svg" width="65" height="65"><br>
+<sub>This wiki is under construction....</sub>
+</div>
