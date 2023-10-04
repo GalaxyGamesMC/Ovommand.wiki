@@ -1231,8 +1231,7 @@ You can start by [opening an issue](https://github.com/jeffreytse/jekyll-spacesh
 
 This software is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php) © JeffreyTse.
 
-<div align="center">
+<hr><div align="center">
 <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
 <sub>This wiki page is not taken part in the wiki....</sub>
-</div>
-
+</div><hr>
