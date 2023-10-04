@@ -10,11 +10,16 @@ version: 0.0.1
 main: arie\test\Main
 api: 5.4.3
 ```
-```diff
+```yml
 name: OvoTest2
 version: 0.0.1
 main: arie\test2\Main
 api: 5.4.3
-+ depend:
-+   - OvoTest
+
+depend:
+  - OvoTest
 ```
+After doing that, you can use the enum normally without getting crashes if the enums exist.
+
+### 2. Can you overwrite default enums?
+No, but you can change soft enum enums...

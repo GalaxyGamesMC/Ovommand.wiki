@@ -3,11 +3,12 @@
 ⠀⠀[1. Getting with custom enum](#1-getting-with-custom-enum)<br>
 ⠀⠀[2. How to add Enum Parameter to my Command](#2-how-to-add-enum-parameter-to-my-command)<br>
 [C - Shared global enum manager](#c---shared-global-enum-manager)<br>
-[C - List of command enums](#d---list-of-command-enums)<br>
+[D - List of command enums](#d---list-of-command-enums)<br>
 ⠀⠀- [Boolean](#boolean)<br>
 ⠀⠀- [Vanilla Gamemode](#gamemode)<br>
 ⠀⠀- [PocketMine Gamemode](#pocketmine-gamemode)<br>
-⠀⠀- [Online players](#online-players)
+⠀⠀- [Online players](#online-players)<br>
+[E - Frequently questioned answers](#e---fqa)
 # A - Understand Enums
 In Minecraft Bedrock Edition, command enums refer to the predefined values or options that can be used as parameters in various commands. These enums are essentially a set of constants that represent different states, properties, or types within the game.
 
@@ -298,3 +299,6 @@ Source: [Microsoft Creator](https://learn.microsoft.com/en-us/minecraft/creator/
 | `normal`   | `n` `2` | Normal   |
 | `hard`     | `h` `3` | Hard     |
 </details>
+
+# E - FQA
+[1. How to use enums from other plugins?](https://github.com/GalaxyGamesMC/Ovommand/wiki/FQA%EA%9E%89-General#1-how-to-use-enums-from-other-plugins)
