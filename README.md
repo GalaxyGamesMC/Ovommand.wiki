@@ -11,7 +11,6 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand_stupon.svg" width="15%" height="45"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand_stupon.svg" width="15%" height="45"/>
 </p><hr>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/ovommand.svg" width="15%" height="45"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/berlin_blue/ovommand.svg" width="15%" height="45"/>
@@ -39,7 +38,6 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand_stupon.svg" width="30%" height="65"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand_stupon.svg" width="30%" height="65"/>
 </p><hr>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/ovommand.svg" width="30%" height="65"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/berlin_blue/ovommand.svg" width="30%" height="65"/>
@@ -48,7 +46,6 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand.svg" width="30%" height="65"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand.svg" width="30%" height="65"/>
 </p><hr>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/ovommand_tired.svg" width="30%" height="65"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/berlin_blue/ovommand_tired.svg" width="30%" height="65"/>
@@ -57,7 +54,6 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand_tired.svg" width="30%" height="65"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand_tired.svg" width="30%" height="65"/>
 </p><hr>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/idumpster/image/main/dump/gif/ovommand_blue_stupon_tired.gif" width="30%"><br>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/dump/gif/ovommand_cropped_blue.gif" width="30%"/>
