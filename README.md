@@ -13,7 +13,7 @@
   <figcaption> Your text </figcaption>
 </figure>
 
-<h1 style="color:blue;">A Blue Heading</h1>
+<p style="color:blue;">A Blue Heading</p>
 
 <p style="color:red;">A red paragraph.</p>
 
