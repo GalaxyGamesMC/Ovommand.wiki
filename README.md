@@ -20,7 +20,6 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand.svg" width="15%" height="45"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand.svg" width="15%" height="45"/>
 </p><hr>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/ovommand_tired.svg" width="15%" height="45"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/berlin_blue/ovommand_tired.svg" width="15%" height="45"/>
