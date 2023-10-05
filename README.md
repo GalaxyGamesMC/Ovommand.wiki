@@ -12,3 +12,20 @@
   <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
   <figcaption> Your text </figcaption>
 </figure>
+
+<h1 style="color:blue;">A Blue Heading</h1>
+
+<p style="color:red;">A red paragraph.</p>
+
+<style>
+#container { width: 100px;//whatever width you want }
+
+#image {width: 100%; //fill up whole div }
+
+#text { text-align: justify; }    
+</style>
+
+ <div id="container"> 
+     <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" id="image" /> 
+     <p id="text">oooh look! text!</p> 
+ </div>
