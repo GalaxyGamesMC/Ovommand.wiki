@@ -14,8 +14,8 @@ I don't think Ovommand have any meanings to it but the `Ovo` in means `egg`. The
 /)___)<br>
 “ ”<br>
     </th>
-    <th width="30%"><img src="owl.png" width="70%"></th>
-    <th width="50%"><img src="egg.png" width="50%"></th>
+    <th width="30%"><img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/other/owl.png" width="70%"></th>
+    <th width="50%"><img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/other/egg.png" width="50%"></th>
   </tr>
 </table>
 </p>
