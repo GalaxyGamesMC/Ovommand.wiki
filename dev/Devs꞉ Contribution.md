@@ -1,7 +1,6 @@
-* [Home](https://github.com/GalaxyGamesMC/Ovommand/wiki)
-  <br><br>
-* [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
-* [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
+### Shortcut:
+[Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)<br>
+[Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
 
 I don't know what to write down ;-;
 
