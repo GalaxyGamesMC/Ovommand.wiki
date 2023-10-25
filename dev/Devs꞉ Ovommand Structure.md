@@ -1,3 +1,8 @@
+* [Home](https://github.com/GalaxyGamesMC/Ovommand/wiki)
+<br><br>
+* [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
+* [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
+
 ## A. Command structure
 Each ovommands (ovommand's commands) can have multiple sub-commands, the same applied to sub-commands too.
 
@@ -9,7 +14,7 @@ todo: what should i do with this
 ## B. Shared namespace root
 Ovommand uses a virion v3.1 feature called `shared-namespace-root`, this allowed Ovommand to create a shared namespace across all plugins.
 
-This was used to store enums data and register `OvommandHook` for managing and idk...
+This was used to store enums data and registered `OvommandHook` for managing and idk...
 
 todo: i will add an image showing this later?
 
