@@ -2,7 +2,6 @@
 > [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)<br>
 > [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
 
-
 [A. Command structure](#a-command-structure)<br>
 [B. Shared namespace root](#b-shared-namespace-root)<br>
 
