@@ -18,9 +18,9 @@ TODO: Better table and docs
 Before you start using it, you should read through the DOCS a bit so you can take full advantage of Ovommand's functions!
 
 #### Other docs:
-- https://learn.microsoft.com/en-us/minecraft/creator/commands/commands <br>
-- https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction <br>
-- https://wiki.bedrock.dev/commands/selectors.html <br>
+- https://learn.microsoft.com/en-us/minecraft/creator/commands/commands
+- https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction
+- https://wiki.bedrock.dev/commands/selectors.html
 
 #### To developers:
 - [Docs꞉ Getting Started with Ovommand](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand)
