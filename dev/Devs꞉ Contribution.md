@@ -2,7 +2,10 @@
 > [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)<br>
 > [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
 
-
+[A. Ovommand source](#a-command-structure)<br>
+[B. Github Wiki](#b-github-wiki)<br>
+⠀⠀[1. Input characters](#1-input-characters)<br>
+⠀⠀[2. Ovos](#2-ovos)<br>
 ## A. Ovommand source
 
 ## B. Github Wiki
