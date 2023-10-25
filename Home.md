@@ -23,16 +23,14 @@ Before you start using it, you should read through the DOCS a bit so you can tak
 - https://wiki.bedrock.dev/commands/selectors.html <br>
 
 #### To developers:
-* [Docs꞉ Getting Started with Ovommand](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand)
-* [Docs꞉ Parameter](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter)
-* [Docs꞉ Enum](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum)
-* [Docs꞉ Result](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Result)
-
-
-* [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
+- [Docs꞉ Getting Started with Ovommand](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Getting-Started-with-Ovommand)
+- [Docs꞉ Parameter](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Parameter)
+- [Docs꞉ Enum](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Enum)
+- [Docs꞉ Result](https://github.com/GalaxyGamesMC/Ovommand/wiki/Docs%EA%9E%89-Result)
+- [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
 #### To contributors:
-* [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
-* [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
+- [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
+- [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Ovommand-Structure)
 
 <hr><p align="center">
 <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
