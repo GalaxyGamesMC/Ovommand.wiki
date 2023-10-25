@@ -17,10 +17,14 @@ TODO: Better table and docs
 
 Before you start using it, you should read through the DOCS a bit so you can take full advantage of Ovommand's functions!
 
-Other docs:
+#### Other docs:
 - https://learn.microsoft.com/en-us/minecraft/creator/commands/commands <br>
 - https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction <br>
 - https://wiki.bedrock.dev/commands/selectors.html <br>
+
+#### To developers and contributors:
+- [Devs꞉ Contribution](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
+- [Devs꞉ Ovommand Structure](https://github.com/GalaxyGamesMC/Ovommand/wiki/Devs%EA%9E%89-Contribution)
 
 <hr><p align="center">
 <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
