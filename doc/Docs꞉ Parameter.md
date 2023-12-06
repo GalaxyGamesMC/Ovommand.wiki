@@ -126,6 +126,8 @@ Target has higher priority than a lot of parameters <br>
 String has higher priority than some <br>
 Position has equal priority to String <br>
 
+Soft enums will break the auto-hint!
+
 In short, those parameters require data-type input such as int, string, etc... most likely to have higher priority than those which have hardcoded value<br>
 
 TODO: Make a list for this issue

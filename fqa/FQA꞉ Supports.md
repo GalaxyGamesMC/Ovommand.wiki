@@ -20,7 +20,7 @@ depend:
 After doing that, you can use the enum normally without getting crashes if the enums exist.
 
 ### 2. Can you overwrite default enums?
-No, but you can change soft enum enums...
+Not to the default hardcoded enum, but you can change the default soft enums...
 
 <hr><p align="center">
 <img alt="ovo_warning" src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand_stupon.svg" width="65" height="45"><br>
