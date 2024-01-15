@@ -2,7 +2,9 @@
 [B - How to use enum in Ovommand](#b---how-to-use-enum-in-ovommand)<br>
 ⠀⠀[1. Getting with custom enum](#1-getting-with-custom-enum)<br>
 ⠀⠀[2. How to add Enum Parameter to my Command](#2-how-to-add-enum-parameter-to-my-command)<br>
-[C - Shared global enum manager](#c---shared-global-enum-manager)<br>
+[C - Enum behaviors & privacy](#c---enum-behaviors--privacy)<br>
+⠀⠀[1. Behavior of enums](#1-behavior-of-enums)<br>
+⠀⠀[2. Detail](#2-detail)<br>
 [D - List of command enums](#d---list-of-command-enums)<br>
 ⠀⠀- [Boolean](#boolean)<br>
 ⠀⠀- [Vanilla Gamemode](#gamemode)<br>
@@ -117,9 +119,29 @@ class TestCommand extends BaseCommand{
 }
 ```
 // TODO: UPDATE DOCS LATER
-# C - Shared global enum manager
-## 1. What is shared global enum manager
-It's the 
+# C - Enum behaviors & privacy
+## 1. Behavior of enums
+
+|                                                                       | Soft Enum | Hard Enum |
+|:----------------------------------------------------------------------|:---------:|:---------:|
+| Can value be read by owner?                                           |    YES    |    YES    |
+| Can value be read by other? (Public)                                  |    YES    |    YES    |
+| Can value be read by other? (Private)                                 |    NO     |    NO     |
+| Can value be written by owner? (Before server starts)                 |    YES    |    YES    |
+| Can value be written by others? (Private)                             |    NO     |    NO     |
+| Can value be written by others? (Before server starts, not Protected) |    YES    |    YES    |
+| Can value be written by owner? (After server starts)                  |    YES    |    NO     |
+| Can value be written by others? (After server starts, not Protected)  |    YES    |    NO     |
+| Can value be written by others? (Before server starts, Protected)     |    NO     |    NO     |
+| Can value be written by others? (After server starts, Protected)      |    NO     |    NO     |
+| Can alias be written by owner? (Before server starts)                 |    YES    |    YES    |
+| Can alias be written by owner? (After server starts)                  |    YES    |    NO     |
+| Can alias be written by others? (Before server starts, not Protected) |    YES    |    YES    |
+| Can alias be written by others? (Before server starts, Protected)     |    NO     |    NO     |
+| Can alias be written by others? (After server starts, not Protected)  |    YES    |    NO     |
+| Can alias be written by others? (After server starts, Protected)      |    NO     |    NO     |
+## 2. Detail
+TODO...
 
 # D - List of command enums:
 | Type                                                                                                              | Description                                                                       | Is vanilla | Supported |
