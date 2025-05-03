@@ -27,7 +27,14 @@
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/ovommand_tired.svg" width="15%" height="45"/>
   <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/ovommand_tired.svg" width="15%" height="45"/>
 </p><hr>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/yellow/short/ovommand.svg" width="15%" height="45"/>
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/berlin_blue/short/ovommand.svg" width="15%" height="45"/>
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/bice_green/short/ovommand.svg" width="15%" height="45"/>
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/blue/short/ovommand.svg" width="15%" height="45"/>
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/black/short/ovommand.svg" width="15%" height="45"/>
+  <img src="https://raw.githubusercontent.com/idumpster/image/main/ovommand/svg/white/short/ovommand.svg" width="15%" height="45"/>
+</p><hr>
 <hr>
 
 <p align="center">
